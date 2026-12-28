@@ -1,6 +1,6 @@
 # SDSD — Sanity-Driven Software Development
 
-> *"The best code is the one that survives contact with stakeholders."*
+> *"Most software problems are human problems with technical consequences."*
 
 ## What is SDSD?
 
@@ -31,7 +31,7 @@ This documentation suite is organized into progressive sections. Sequential read
 | 06 | [ADR & Decision Documentation](./06-adr-documentation.md) | Architecture Decision Records, decision logs, traceability |
 | 07 | [Agile as a Shield](./07-agile-protection.md) | DoD, DoR, acceptance criteria, BDD — using Agile to protect yourself |
 | 08 | [Scope Management](./08-scope-management.md) | Preventing and managing scope creep |
-| 09 | [Stakeholder Anti-Patterns](./09-stakeholder-antipatterns.md) | Cataloging the most common dysfunctional behaviors |
+| 09 | [Project Anti-Patterns](./09-stakeholder-antipatterns.md) | Cataloging the most common dysfunctional behaviors |
 | 10 | [Domain-Driven Design](./10-ddd-protection.md) | DDD as a shared language and protection tool |
 | 11 | [Templates and Tools](./11-templates-tools.md) | Practical templates, checklists, defense scripts |
 | 12 | [References and Reading](./12-references.md) | Books, papers, research, online resources |
@@ -48,10 +48,10 @@ For those in a hurry, these are the highest-impact practices:
 3. **Use an ADR for every relevant architectural decision.**
 4. **Define DoD and DoR before starting every sprint.**
 5. **No change without a formal Change Request.**
-6. **Frequent demos.** Those who don't see, invent.
+6. **Frequent demos.** People can only correct what they can see.
 7. **Create a shared vocabulary (Ubiquitous Language) with the business.**
 8. **Trace requirements end-to-end** (RTM: Requirements Traceability Matrix).
-9. **Automate verification** — tests are legal proof of conformance.
+9. **Automate verification** — tests show the software does what was agreed.
 10. **Document your assumptions** — making them explicit is more powerful than hiding them.
 
 ---
@@ -59,7 +59,7 @@ For those in a hurry, these are the highest-impact practices:
 ## Who This Is For
 
 - **Senior/Lead Developers** who manage the interface with the business
-- **Software Architects** who need to defend their choices
+- **Software Architects** who need to explain their choices
 - **Tech Leads** who want to protect their team
 - **CTOs / VPs of Engineering** who need to manage technical governance
 - **Developers** (at any level) who find themselves in dysfunctional contexts

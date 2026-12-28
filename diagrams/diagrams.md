@@ -19,7 +19,7 @@ Complete flow from elicitation to ongoing management, with the 5 main phases and
 ---
 
 ### `antipatterns-radar.svg`
-**Stakeholder Anti-Patterns Map**
+**Project Anti-Patterns Map**
 
 Scatter diagram that positions the 12 cataloged anti-patterns on two axes: frequency (how often they occur) and potential damage (how much they impact the project). Useful for prioritizing countermeasures.
 

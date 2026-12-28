@@ -1,8 +1,8 @@
-# 09 — Stakeholder Anti-Patterns
+# 09 — Project Anti-Patterns
 
 > *"You cannot solve a problem you haven't named."*
 
-Cataloging stakeholder anti-patterns is not an exercise in cynicism: it is **professional pattern recognition**. Those who recognize an anti-pattern can apply the correct countermeasure instead of reacting emotionally or randomly.
+Cataloging project anti-patterns is not an exercise in cynicism: it is **professional pattern recognition**. Those who recognize an anti-pattern can apply the correct countermeasure instead of reacting emotionally or randomly.
 
 These anti-patterns describe *behaviors* that arise from circumstances and incentives, not types of people: anyone, developers included, can fall into them on a bad day.
 
