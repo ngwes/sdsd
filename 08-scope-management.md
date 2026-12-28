@@ -279,4 +279,4 @@ Professional response scripts for the most common situations:
 
 ---
 
-*Previous: [07 — Agile as a Shield](./07-agile-protection.md) | Next: [09 — Stakeholder Anti-Patterns](./09-stakeholder-antipatterns.md)*
+*Previous: [07 — Agile as a Shield](./07-agile-protection.md) | Next: [09 — Project Anti-Patterns](./09-stakeholder-antipatterns.md)*

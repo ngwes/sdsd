@@ -297,4 +297,4 @@ This conversation uses the domain language, not the technical language. Stakehol
 
 ---
 
-*Previous: [09 — Stakeholder Anti-Patterns](./09-stakeholder-antipatterns.md) | Next: [11 — Templates and Tools](./11-templates-tools.md)*
+*Previous: [09 — Project Anti-Patterns](./09-stakeholder-antipatterns.md) | Next: [11 — Templates and Tools](./11-templates-tools.md)*
